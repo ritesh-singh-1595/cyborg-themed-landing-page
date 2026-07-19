@@ -1,0 +1,13 @@
+{
+  "name": "neurotech-cyborg-landing",
+  "version": "1.0.0",
+  "description": "NeuroTech Cyborg Systems Inc. - Retro-futuristic cyborg landing page",
+  "scripts": {
+    "start": "npx serve . -l 3000",
+    "dev": "npx serve . -l 3000",
+    "copy-assets": "node embed_images.js"
+  },
+  "keywords": ["cyborg", "neurotech", "landing-page", "cyberpunk"],
+  "author": "NeuroTech Systems",
+  "license": "MIT"
+}

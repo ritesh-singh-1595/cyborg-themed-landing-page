@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="NeuroTech Cyborg Systems - Building the next generation of human and AI collaboration. Premium retro-futuristic landing page.">
+  <title>NeuroTech Cyborg Systems Inc. | The Future is Human + AI</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <!-- Cybernetic Grid & Lighting overlays -->
+  <div class="grid-background"></div>
+  <div class="grid-floor"></div>
+
+  <!-- Main Monitor Window Frame wrapper -->
+  <div class="monitor-frame">
+
+    <!-- HEADER AREA -->
+    <header>
+      <!-- Logo brand -->
+      <div class="logo-container">
+        <!-- SVG Cyber-Shield Emblem -->
+        <svg viewBox="0 0 100 100" class="logo-icon">
+          <defs>
+            <linearGradient id="logo-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00ffff" />
+              <stop offset="100%" stop-color="#0055ff" />
+            </linearGradient>
+            <linearGradient id="logo-green" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00ff66" />
+              <stop offset="100%" stop-color="#008822" />
+            </linearGradient>
+          </defs>
+          <polygon points="50,8 92,32 92,72 50,94 8,72 8,32" stroke="url(#logo-cyan)" stroke-width="2.5" fill="none" />
+          <polygon points="50,18 82,37 82,67 50,82 18,67 18,37" stroke="url(#logo-green)" stroke-width="2"
+            fill="none" />
+          <path d="M50,30 L70,47 L50,80 L30,47 Z" fill="rgba(0, 229, 255, 0.15)" stroke="url(#logo-cyan)"
+            stroke-width="1.5" />
+          <circle cx="50" cy="48" r="8" fill="url(#logo-green)" />
+        </svg>
+        <div class="logo-text">
+          <span class="logo-title">NEUROTECH™</span>
+          <span class="logo-subtitle">CYBORG SYSTEMS INC.</span>
+        </div>
+      </div>
+
+      <!-- Center Banner -->
+      <div class="sub-banner">
+        BUILDING THE NEXT GENERATION OF HUMAN + AI
+      </div>
+
+      <!-- System Status Window -->
+      <div class="cyber-window cyan-theme">
+        <div class="cyber-window-header">
+          <span class="cyber-window-title">System Status</span>
+          <div class="cyber-window-controls">
+            <div class="cyber-control-btn">_</div>
+            <div class="cyber-control-btn">X</div>
+          </div>
+        </div>
+        <div class="system-status-container">
+          <div class="status-list">
+            <div class="status-item">
+              <span class="status-label">AI CORE :</span>
+              <span class="status-val">ONLINE</span>
+            </div>
+            <div class="status-item">
+              <span class="status-label">CYBERNETIC LINK :</span>
+              <span class="status-val stable">STABLE</span>
+            </div>
+            <div class="status-item">
+              <span class="status-label">NEURAL NET :</span>
+              <span class="status-val">ACTIVE</span>
+            </div>
+          </div>
+          <!-- Avatar Picture -->
+          <div class="status-avatar-frame">
+            <img id="img-avatar" src="assets/cyborg_avatar.png" alt="Cyborg AI Avatar"
+              onerror="this.style.display='none'">
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN BODY GRID -->
+    <main class="main-grid">
+
+      <!-- LEFT SIDEBAR -->
+      <section class="sidebar-col">
+
+        <!-- Navigation Menu -->
+        <nav class="cyber-window">
+          <div class="cyber-window-header">
+            <span class="cyber-window-title">-- NAVIGATION --</span>
+          </div>
+          <div class="nav-menu">
+            <a href="#" class="nav-link active" id="nav-home">
+              <!-- House Icon -->
+              <svg viewBox="0 0 24 24">
+                <path d="M10,20V14H14V20H19V12H22L12,3L2,12H5V20H10Z" />
+              </svg>
+              HOME
+            </a>
+            <a href="#" class="nav-link" id="nav-tech">
+              <!-- Brain Circuit Icon -->
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12,3C7.58,3 4,4.79 4,7C4,9.21 7.58,11 12,11C16.42,11 20,9.21 20,7C20,4.79 16.42,3 12,3M12,13C7.58,13 4,14.79 4,17C4,19.21 7.58,21 12,21C16.42,21 20,19.21 20,17C20,14.79 16.42,13 12,13Z" />
+              </svg>
+              TECHNOLOGY
+            </a>
+            <a href="#" class="nav-link" id="nav-solutions">
+              <!-- Mechanical Arm Icon -->
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M22,2V4H20V6H18V8H16V10H14V12H12V14H10V16H8V18H6V20H2V22H6V20H8V18H10V16H12V14H14V12H16V10H18V8H20V6H22V4H24V2H22M12,6V8H10V10H8V12H6V14H4V16H2V6H12Z" />
+              </svg>
+              SOLUTIONS
+            </a>
+            <a href="#" class="nav-link" id="nav-products">
+              <!-- Cube Icon -->
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12,2L1,8L12,14L23,8L12,2M1,10L12,16L23,10V12L12,18L1,12V10M1,14L12,20L23,14V16L12,22L1,16V14Z" />
+              </svg>
+              PRODUCTS
+            </a>
+            <a href="#" class="nav-link" id="nav-company">
+              <!-- Office Buildings Icon -->
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M2,2H22V22H2V2M4,4V20H10V4H4M12,4V20H20V4H12M6,6H8V8H6V6M6,10H8V12H6V10M6,14H8V16H6V14M14,6H18V8H14V6M14,10H18V12H14V10M14,14H18V16H14V14Z" />
+              </svg>
+              COMPANY
+            </a>
+            <a href="#" class="nav-link" id="nav-pricing">
+              <!-- Dollar Sign Icon -->
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M15,10H11V11H15V14H13V15H11V14H9V12H13V11H9V8H11V7H13V8H15V10Z" />
+              </svg>
+              PRICING
+            </a>
+            <a href="#" class="nav-link" id="nav-contact">
+              <!-- Envelope Icon -->
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M20,4H4C2.89,4 2,4.89 2,6V18C2,19.1 2.89,20 4,20H20C21.1,20 22,19.1 22,18V6C22,4.89 21.1,4 20,4M20,8L12,13L4,8V6L12,11L20,6V8Z" />
+              </svg>
+              CONTACT
+            </a>
+          </div>
+        </nav>
+
+        <!-- Quick Info Panel -->
+        <div class="cyber-window">
+          <div class="cyber-window-header">
+            <span class="cyber-window-title">>> QUICK INFO</span>
+          </div>
+          <div class="quick-info-container">
+            <!-- Futuristic Body Scan Visual -->
+            <div class="wireframe-visual scan-img-container">
+              <img id="img-body-scan" src="assets/body_scan.png" alt="Full-body holographic scan" class="scan-img"
+                onerror="this.parentElement.classList.add('img-missing')">
+              <div class="scan-sweep-line green-sweep"></div>
+            </div>
+
+            <!-- Tech details list -->
+            <div class="info-details">
+              <div class="info-row">
+                <span class="info-label">MODEL:</span>
+                <span class="info-val">NTX-9.0</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">STATUS:</span>
+                <span class="info-val">OPERATIONAL</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">POWER:</span>
+                <span class="info-val">98.7%</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">UPTIME:</span>
+                <span class="info-val" id="uptime-val">15:42:31</span>
+              </div>
+            </div>
+
+            <button class="cyber-btn">MORE INFO</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CENTER HERO SECTION -->
+      <section class="sidebar-col" style="grid-column: span 1;">
+        <!-- Container for hero elements -->
+        <div class="cyber-window purple-theme"
+          style="flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+          <div class="cyber-window-header">
+            <span class="cyber-window-title">System Interface</span>
+          </div>
+
+          <div class="hero-container">
+            <!-- Text Content -->
+            <div class="hero-content">
+              <h1 class="hero-main-title">
+                <span class="white-text">THE FUTURE IS</span>
+                <span class="glow-gradient">HUMAN + AI</span>
+              </h1>
+
+              <h2 class="hero-subtitle">INTELLIGENT AUTOMATION. BEYOND IMAGINATION.</h2>
+
+              <p class="hero-desc">
+                We combine advanced <span class="cyber-highlight">AI</span>, robotics, and human ingenuity to create
+                intelligent systems that think, adapt, and evolve.
+                <br><br>
+                The future is not coming.
+                <br>
+                <strong>It's already here.</strong>
+              </p>
+
+              <div class="hero-actions">
+                <button class="btn-magenta">&gt; GET STARTED</button>
+                <button class="btn-blue">&gt; WATCH DEMO</button>
+              </div>
+            </div>
+
+            <!-- Cyborg Hero Artwork Layer -->
+            <div class="hero-cyborg-art">
+              <img id="img-hero" src="assets/cyborg_hero.png" alt="Cyborg Hero Concept"
+                onerror="this.style.opacity='0'">
+            </div>
+          </div>
+
+          <div class="hero-divider"></div>
+        </div>
+      </section>
+
+      <!-- RIGHT SIDEBAR -->
+      <section class="sidebar-col right-sidebar">
+
+        <!-- Neural Interface Panel -->
+        <div class="cyber-window cyan-theme">
+          <div class="cyber-window-header">
+            <span class="cyber-window-title">NEURAL INTERFACE v2.5</span>
+            <div class="cyber-window-controls">
+              <div class="cyber-control-btn">X</div>
+            </div>
+          </div>
+          <div class="neural-interface-box">
+            <!-- Futuristic Neural Brain Scan Visual -->
+            <div class="neural-radar-container scan-img-container">
+              <img id="img-brain-scan" src="assets/brain_scan.png" alt="Neural brain interface scan"
+                class="scan-img neural-scan-img" onerror="this.parentElement.classList.add('img-missing')">
+              <div class="scan-sweep-line cyan-sweep"></div>
+            </div>
+
+            <div class="neural-info">
+              <div class="neural-info-labels">
+                <span class="neural-label">BRAIN SIGNAL ANALYSIS</span>
+                <span class="neural-label" style="color: var(--text-gray); font-size: 0.65rem;">DATA FLOW</span>
+              </div>
+              <!-- Animate Wave Bars -->
+              <div class="neural-wave-chart">
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+              </div>
+            </div>
+
+            <div class="neural-sync">
+              SYNC: 100%
+            </div>
+          </div>
+        </div>
+
+        <!-- Code Stream Panel -->
+        <div class="cyber-window">
+          <div class="cyber-window-header">
+            <span class="cyber-window-title">CODE STREAM</span>
+          </div>
+          <div class="code-stream-box">
+            <!-- Simulated Logs -->
+            <div class="terminal-logs" id="terminal-logs">
+              <p>&gt; INITIALIZING AI CORE...</p>
+              <p>&gt; LOADING NEURAL NETWORKS...</p>
+              <p>&gt; CONNECTING TO MAINFRAME...</p>
+              <p>&gt; SYSTEM CHECK... OK</p>
+              <p>&gt; READY.</p>
+            </div>
+            <!-- Spinning Sphere -->
+            <div class="sphere-container">
+              <svg viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="44" stroke-dasharray="2 3" />
+                <ellipse cx="50" cy="50" rx="44" ry="12" />
+                <ellipse cx="50" cy="50" rx="12" ry="44" />
+                <line x1="6" y1="50" x2="94" y2="50" />
+                <line x1="50" y1="6" x2="50" y2="94" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- News & Updates Panel -->
+        <div class="cyber-window">
+          <div class="cyber-window-header">
+            <span class="cyber-window-title">NEWS / UPDATES</span>
+            <div class="cyber-window-controls">
+              <div class="cyber-control-btn">X</div>
+            </div>
+          </div>
+          <div class="news-box">
+            <div class="news-item">
+              <span class="news-date">05.24.90</span>
+              <span class="news-title">NeuroTech 2.0 System Update Released</span>
+            </div>
+            <div class="news-item">
+              <span class="news-date">05.20.90</span>
+              <span class="news-title">New AI Module NTX-9.0 Now Available</span>
+            </div>
+            <div class="news-item">
+              <span class="news-date">05.15.90</span>
+              <span class="news-title">Robotics Division Expands Operations</span>
+            </div>
+            <button class="news-footer-btn">MORE NEWS &gt;</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- CORE TECHNOLOGIES LOWER ROW -->
+    <section class="cyber-window purple-theme core-techs-container" style="margin-top: 20px;">
+      <div class="cyber-window-header"
+        style="align-self: center; border-radius: 4px; border: 1px solid var(--border-color-purple); transform: translateY(-24px); margin-bottom: -18px; background: #03050a; padding: 20px 20px;">
+        <span class="cyber-window-title" style="color: var(--text-purple); text-shadow: var(--glow-purple);">OUR CORE
+          TECHNOLOGIES</span>
+      </div>
+
+      <div class="core-techs-grid">
+        <!-- Tech 1: AI -->
+        <div class="tech-card purple-theme">
+          <svg class="tech-icon" viewBox="0 0 24 24">
+            <path
+              d="M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9S16.97,3,12,3z M12,17c-2.76,0-5-2.24-5-5s2.24-5,5-5s5,2.24,5,5S14.76,17,12,17z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg>
+          <span class="tech-title">AI Intelligence</span>
+          <p class="tech-desc">Advanced machine learning systems that process, learn and adapt in real-time.</p>
+          <a href="#" class="tech-link">LEARN MORE &gt;</a>
+        </div>
+
+        <!-- Tech 2: Robotics -->
+        <div class="tech-card yellow-theme">
+          <svg class="tech-icon" viewBox="0 0 24 24">
+            <path
+              d="M12,2a10,10 0 0,0-10,10 10,10 0 0,0 10,10 10,10 0 0,0 10-10A10,10 0 0,0 12,2M12,4A2,2 0 0,1 14,6A2,2 0 0,1 12,8A2,2 0 0,1 10,6A2,2 0 0,1 12,4M12,18H8V14H6V12H8V10H10V12H14V10H16V12H18V14H16V18H12Z" />
+          </svg>
+          <span class="tech-title">Robotics</span>
+          <p class="tech-desc">Next-generation robotics with precision engineering and autonomous control.</p>
+          <a href="#" class="tech-link">LEARN MORE &gt;</a>
+        </div>
+
+        <!-- Tech 3: Neural Processing -->
+        <div class="tech-card cyan-theme">
+          <svg class="tech-icon" viewBox="0 0 24 24">
+            <path
+              d="M12,2c-5.52,0-10,4.48-10,10s4.48,10,10,10s10-4.48,10-10S17.52,2,12,2z M13,16h-2v-6h2V16z M13,8h-2V6h2V8z" />
+          </svg>
+          <span class="tech-title">Neural Processing</span>
+          <p class="tech-desc">High-speed neural networks for complex cybernetic data analysis.</p>
+          <a href="#" class="tech-link">LEARN MORE &gt;</a>
+        </div>
+
+        <!-- Tech 4: Automation -->
+        <div class="tech-card magenta-theme">
+          <svg class="tech-icon" viewBox="0 0 24 24">
+            <path
+              d="M12,15.5A3.5,3.5 0 0,1 8.5,12A3.5,3.5 0 0,1 12,8.5A3.5,3.5 0 0,1 15.5,12A3.5,3.5 0 0,1 12,15.5M19.43,12.97C19.47,12.65 19.5,12.33 19.5,12C19.5,11.67 19.47,11.34 19.43,11L21.54,9.37C21.73,9.22 21.78,8.95 21.66,8.73L19.66,5.27C19.54,5.05 19.27,4.96 19.05,5.05L16.56,6.05C16.04,5.66 15.47,5.34 14.86,5.08L14.48,2.42C14.44,2.18 14.24,2 14,2H10C9.76,2 9.56,2.18 9.52,2.42L9.14,5.08C8.53,5.34 7.96,5.66 7.44,6.05L4.95,5.05C4.73,4.96 4.46,5.05 4.34,5.27L2.34,8.73C2.21,8.95 2.27,9.22 2.46,9.37L4.57,11C4.53,11.34 4.5,11.67 4.5,12C4.5,12.33 4.53,12.65 4.57,12.97L2.46,14.63C2.27,14.78 2.21,15.05 2.34,15.27L4.34,18.73C4.46,18.95 4.73,19.04 4.95,18.95L7.44,17.95C7.96,18.34 8.53,18.66 9.14,18.92L9.52,21.58C9.56,21.82 9.76,22 10,22H14C14.24,22 14.44,21.82 14.48,21.58L14.86,18.92C15.47,18.66 16.04,18.34 16.56,17.95L19.05,18.95C19.27,19.04 19.54,18.95 19.66,18.73L21.66,15.27C21.78,15.05 21.73,14.78 21.54,14.63L19.43,12.97Z" />
+          </svg>
+          <span class="tech-title">Automation</span>
+          <p class="tech-desc">Intelligent automation solutions that optimize workflows and processes.</p>
+          <a href="#" class="tech-link">LEARN MORE &gt;</a>
+        </div>
+
+        <!-- Tech 5: Security -->
+        <div class="tech-card blue-theme">
+          <svg class="tech-icon" viewBox="0 0 24 24">
+            <path
+              d="M12,1L3,5V11C3,16.55 6.84,21.74 12,23C17.16,21.74 21,16.55 21,11V5L12,1M12,5A6,6 0 0,1 18,11A6,6 0 0,1 12,17A6,6 0 0,1 6,11A6,6 0 0,1 12,5M12,7.5A3.5,3.5 0 0,0 8.5,11A3.5,3.5 0 0,0 12,14.5A3.5,3.5 0 0,0 15.5,11A3.5,3.5 0 0,0 12,7.5Z" />
+          </svg>
+          <span class="tech-title">Security</span>
+          <p class="tech-desc">Enterprise-grade security with AI-powered threat detection and prevention.</p>
+          <a href="#" class="tech-link">LEARN MORE &gt;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUSTED BY / PARTNER LOGOS -->
+    <div class="trusted-container">
+      <span class="trusted-title">TRUSTED BY LEADERS WORLDWIDE</span>
+      <div class="logo-bar">
+        <!-- IBM -->
+        <svg class="brand-logo" viewBox="0 0 100 40" style="height: 22px;">
+          <g fill="#0055ff">
+            <rect x="5" y="5" width="20" height="2" />
+            <rect x="5" y="9" width="20" height="2" />
+            <rect x="5" y="13" width="20" height="2" />
+            <rect x="5" y="17" width="20" height="2" />
+            <rect x="5" y="21" width="20" height="2" />
+            <rect x="5" y="25" width="20" height="2" />
+            <rect x="5" y="29" width="20" height="2" />
+            <rect x="5" y="33" width="20" height="2" />
+            <!-- letter gaps -->
+            <rect x="35" y="5" width="25" height="30" fill="none" stroke="#0055ff" stroke-width="2"
+              stroke-dasharray="2 2" />
+            <text x="5" y="30" font-family="'Orbitron', sans-serif" font-weight="900" font-size="28"
+              letter-spacing="1">IBM</text>
+          </g>
+        </svg>
+
+        <!-- Microsoft -->
+        <svg class="brand-logo" viewBox="0 0 160 40" style="height: 20px;">
+          <g transform="translate(5, 5)">
+            <rect x="0" y="0" width="14" height="14" fill="#f25022" />
+            <rect x="16" y="0" width="14" height="14" fill="#7fba00" />
+            <rect x="0" y="16" width="14" height="14" fill="#00a4ef" />
+            <rect x="16" y="16" width="14" height="14" fill="#ffb900" />
+            <text x="38" y="22" font-family="sans-serif" font-weight="bold" font-size="18"
+              fill="#ffffff">Microsoft</text>
+          </g>
+        </svg>
+
+        <!-- Intel -->
+        <svg class="brand-logo" viewBox="0 0 100 40" style="height: 22px;">
+          <ellipse cx="50" cy="20" rx="45" ry="16" fill="none" stroke="#00c8ff" stroke-width="2" />
+          <text x="25" y="26" font-family="sans-serif" font-weight="900" font-style="italic" font-size="19"
+            fill="#00c8ff">intel</text>
+        </svg>
+
+        <!-- NASA -->
+        <svg class="brand-logo" viewBox="0 0 100 40" style="height: 22px;">
+          <!-- Red NASA Worm -->
+          <path
+            d="M10,32 L20,8 L28,8 L18,32 Z M23,20 L37,20 M38,32 L48,8 M42,20 L58,20 M50,32 L60,8 L68,8 L58,32 Z M68,32 L78,8 M72,20 L88,20"
+            fill="none" stroke="#ff0044" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+          <text x="12" y="29" font-family="'Orbitron', sans-serif" font-weight="900" font-size="24" fill="#ff0044"
+            letter-spacing="3">NASA</text>
+        </svg>
+
+        <!-- AT&T -->
+        <svg class="brand-logo" viewBox="0 0 120 40" style="height: 22px;">
+          <circle cx="20" cy="20" r="14" fill="none" stroke="#0099ff" stroke-width="1.5" />
+          <path d="M10,20 Q20,10 30,20 M7,17 Q20,5 33,17 M10,23 Q20,30 30,23 M7,23 Q20,35 33,23" fill="none"
+            stroke="#0099ff" stroke-width="1" />
+          <text x="42" y="27" font-family="sans-serif" font-weight="900" font-size="20" fill="#ffffff">AT&T</text>
+        </svg>
+
+        <!-- Xerox -->
+        <svg class="brand-logo" viewBox="0 0 100 40" style="height: 22px;">
+          <text x="10" y="30" font-family="sans-serif" font-weight="900" font-size="28" fill="#ff0044"
+            letter-spacing="-1">xerox</text>
+        </svg>
+
+        <!-- Digital -->
+        <svg class="brand-logo" viewBox="0 0 120 40" style="height: 20px;">
+          <!-- Digital Equipment Corporation Logo -->
+          <g fill="#ff0044" font-family="monospace" font-weight="bold" font-size="14">
+            <rect x="0" y="8" width="14" height="20" />
+            <text x="3" y="23" fill="#ffffff">d</text>
+            <rect x="16" y="8" width="12" height="20" />
+            <text x="20" y="23" fill="#ffffff">i</text>
+            <rect x="30" y="8" width="14" height="20" />
+            <text x="33" y="23" fill="#ffffff">g</text>
+            <rect x="46" y="8" width="12" height="20" />
+            <text x="50" y="23" fill="#ffffff">i</text>
+            <rect x="60" y="8" width="14" height="20" />
+            <text x="64" y="23" fill="#ffffff">t</text>
+            <rect x="76" y="8" width="14" height="20" />
+            <text x="79" y="23" fill="#ffffff">a</text>
+            <rect x="92" y="8" width="12" height="20" />
+            <text x="96" y="23" fill="#ffffff">l</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- FOOTER ROW -->
+    <footer class="footer-row">
+      <span>© 1997 NeuroTech Cyborg Systems Inc. All Rights Reserved.</span>
+      <div class="footer-links">
+        <a href="#">SITEMAP</a>
+        <span>|</span>
+        <a href="#">PRIVACY POLICY</a>
+        <span>|</span>
+        <a href="#">TERMS OF USE</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>
